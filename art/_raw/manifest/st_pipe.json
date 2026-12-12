@@ -1,0 +1,1 @@
+{"tris": 708, "size": [0.79, 2.03, 0.82], "min": [-0.39, 0.0, -0.42], "max": [0.39, 2.03, 0.4], "group": "stations", "mats": ["Dark", "Glass", "Metal", "Paint"], "nodes": ["st_pipe"], "he": "", "note": "pneumatic tube inlet: 0.8 wide, 2.0 tall, mouth faces front at ~1.0 m", "bytes": 25412}

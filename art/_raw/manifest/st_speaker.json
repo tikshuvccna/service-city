@@ -1,0 +1,1 @@
+{"tris": 728, "size": [1.0, 1.6, 1.02], "min": [-0.5, 0.0, -0.52], "max": [0.5, 1.6, 0.5], "group": "stations", "mats": ["Cone", "Dark", "Metal", "Paint"], "nodes": ["st_speaker"], "he": "", "note": "speaker cabinet 1.0 x 1.0 x 1.6; Paint cone rims", "bytes": 25728}

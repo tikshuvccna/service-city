@@ -1,0 +1,1 @@
+{"tris": 512, "size": [0.98, 1.17, 0.66], "min": [-0.48, 0.0, -0.33], "max": [0.5, 1.17, 0.33], "group": "stations", "mats": ["Cream", "Dark", "Gold", "Metal", "Paint"], "nodes": ["st_mailbox"], "he": "", "note": "street mailbox 1.0 wide, rounded top, slot front, flag; no brand marks", "bytes": 30592}

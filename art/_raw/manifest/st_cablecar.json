@@ -1,0 +1,1 @@
+{"tris": 910, "size": [2.1, 2.79, 1.5], "min": [-1.05, 0.0, -0.75], "max": [1.05, 2.79, 0.75], "group": "stations", "mats": ["Cream", "Dark", "Glass", "Metal", "Paint"], "nodes": ["st_cablecar"], "he": "", "note": "cable-car gondola 2.0 wide, cabin floor at 0.15, hanger grip at ~2.6 m (attach the cable there)", "bytes": 48832}

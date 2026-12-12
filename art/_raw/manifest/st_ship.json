@@ -1,0 +1,1 @@
+{"tris": 1312, "size": [4.0, 1.46, 1.8], "min": [-2.0, 0.0, -0.9], "max": [2.0, 1.46, 0.9], "group": "stations", "mats": ["Fan", "Glass", "Hull", "Metal", "Paint", "Wood", "WoodD"], "nodes": ["st_ship"], "he": "", "note": "hover cargo ship, 4.0 long along X, loading side faces +Y, hover pads under the hull (bottom z=0)", "bytes": 58072}

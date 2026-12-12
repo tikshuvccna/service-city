@@ -1,0 +1,1 @@
+{"tris": 760, "size": [2.82, 3.0, 0.47], "min": [-1.41, 0.0, -0.23], "max": [1.41, 3.0, 0.23], "group": "stations", "mats": ["Cream", "Dark", "Gold", "Metal", "Paint"], "nodes": ["st_gate"], "he": "", "note": "exit arch 2.4 wide, 2.6 tall; Paint band", "bytes": 36380}

@@ -1,0 +1,1 @@
+{"tris": 628, "size": [1.6, 1.2, 0.9], "min": [-0.8, 0.0, -0.45], "max": [0.8, 1.2, 0.45], "group": "stations", "mats": ["Bk0", "Bk1", "Bk2", "Cream", "Glow", "Gold", "Lamp", "Paint", "Wood", "WoodD"], "nodes": ["st_desk"], "he": "", "note": "library desk 1.6 x 0.9 with lamp and books; front panel blank for label", "bytes": 38912}

@@ -1,0 +1,1 @@
+{"tris": 900, "size": [1.6, 3.52, 2.09], "min": [-0.8, 0.0, -1.19], "max": [0.8, 3.52, 0.9], "group": "stations", "mats": ["Cream", "Dark", "Glass", "Gold", "Lamp", "Paint", "Wall", "Wood", "WoodD"], "nodes": ["st_tower"], "he": "", "note": "DNS tower: 1.6 base, 3.5 tall, beacon globe on top, lectern desk at its foot (front)", "bytes": 45744}

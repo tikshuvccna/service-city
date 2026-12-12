@@ -1,0 +1,22 @@
+import { registerIsland } from './index';
+import { island2 } from './i02_bridge';
+import { island3 } from './i03_rail';
+import { island4 } from './i04_stage';
+import { island5 } from './i05_library';
+import { island6 } from './i06_avenue';
+
+registerIsland(island2);
+registerIsland(island3);
+registerIsland(island4);
+registerIsland(island5);
+registerIsland(island6);
+import { island7 } from './i07_tower';
+import { island8 } from './i08_mail';
+registerIsland(island7);
+registerIsland(island8);
+import { island9 } from './i09_cable';
+registerIsland(island9);
+import { island10 } from './i10_control';
+registerIsland(island10);
+import { island11 } from './i11_hub';
+registerIsland(island11);

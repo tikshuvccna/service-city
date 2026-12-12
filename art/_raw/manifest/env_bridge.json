@@ -1,0 +1,1 @@
+{"tris": 440, "size": [2.0, 1.04, 1.01], "min": [-1.0, -0.13, -0.5], "max": [1.0, 0.91, 0.5], "group": "env", "mats": ["Dark", "Rope", "Wood", "WoodD"], "nodes": ["env_bridge"], "he": "", "note": "bridge segment: 1 m long (along Y) x 2 m wide; deck TOP at z=0 (flush with island tops), rope rails", "bytes": 25720}

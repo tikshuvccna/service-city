@@ -1,0 +1,1 @@
+{"tris": 772, "size": [3.06, 4.55, 3.06], "min": [-1.53, 0.0, -1.53], "max": [1.53, 4.55, 1.53], "group": "env", "mats": ["Basket", "Env", "Gold", "Metal", "Paint", "Sand", "WoodD"], "nodes": ["env_balloon"], "he": "", "note": "decor hot-air balloon ~4.5 m tall; Paint = stripes; place it floating (origin at basket bottom)", "bytes": 32652}

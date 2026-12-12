@@ -1,0 +1,1 @@
+{"tris": 432, "size": [1.02, 1.47, 1.03], "min": [-0.51, 0.0, -0.52], "max": [0.51, 1.47, 0.51], "group": "stations", "mats": ["Dark", "Gold", "Metal", "Paint"], "nodes": ["st_lock"], "he": "", "note": "1.0 cube station with a big padlock shackle arch on top; keyhole front", "bytes": 19408}

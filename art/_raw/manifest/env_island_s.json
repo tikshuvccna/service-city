@@ -1,0 +1,1 @@
+{"tris": 744, "size": [8.21, 4.83, 8.28], "min": [-3.86, -4.83, -3.96], "max": [4.35, 0.0, 4.32], "group": "env", "mats": ["Crys", "Crys2", "Grass", "GrassD", "Rock", "RockD", "RockL", "Root", "Soil"], "nodes": ["env_island_s"], "he": "", "note": "small floating island, ~8 m, grass top", "bytes": 46436}

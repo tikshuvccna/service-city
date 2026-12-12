@@ -1,0 +1,1 @@
+{"tris": 700, "size": [1.2, 4.45, 3.9], "min": [-0.6, 0.0, -2.9], "max": [0.6, 4.45, 1.0], "group": "env", "mats": ["Cream", "Dark", "Gold", "Metal", "Paint"], "nodes": ["env_crane"], "he": "", "note": "harbour crane ~4.2 m with jib and hook; Paint = structure", "bytes": 41316}

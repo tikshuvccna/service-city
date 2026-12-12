@@ -1,0 +1,1 @@
+{"tris": 668, "size": [2.45, 2.97, 2.45], "min": [-1.23, 0.0, -1.23], "max": [1.23, 2.97, 1.23], "group": "stations", "mats": ["Dark", "Metal", "Paint"], "nodes": ["st_elevator"], "he": "", "note": "freight elevator: 2.2 x 2.2 open platform (top 0.2) in a 2.6 m frame, hazard edge stripes", "bytes": 38988}

@@ -1,0 +1,1 @@
+{"tris": 1888, "size": [6.05, 3.5, 3.75], "min": [-3.03, 0.0, -2.22], "max": [3.03, 3.5, 1.52], "group": "stations", "mats": ["Dark", "Floor", "Gold", "Lamp", "Metal", "Paint"], "nodes": ["st_stage"], "he": "", "note": "concert stage 6 x 3, deck top 0.6, truss arch with lights and speakers", "bytes": 78828}

@@ -1,0 +1,1 @@
+{"tris": 180, "size": [1.3, 0.11, 1.0], "min": [-0.65, 0.0, -0.5], "max": [0.65, 0.11, 0.5], "group": "env", "mats": ["Dark", "Metal", "WoodD"], "nodes": ["env_rail"], "he": "", "note": "rail track segment 1 m (along Y), rail top at 0.1", "bytes": 12568}

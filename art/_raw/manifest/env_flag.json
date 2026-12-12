@@ -1,0 +1,1 @@
+{"tris": 272, "size": [1.21, 2.59, 0.36], "min": [-0.17, 0.0, -0.18], "max": [1.04, 2.59, 0.18], "group": "env", "mats": ["Dark", "Gold", "Metal", "Paint"], "nodes": ["env_flag"], "he": "", "note": "flag on a 2.5 m pole; Paint = cloth", "bytes": 10436}

@@ -1,0 +1,1 @@
+{"tris": 536, "size": [0.9, 0.55, 1.0], "min": [-0.45, 0.0, -0.5], "max": [0.45, 0.55, 0.5], "group": "stations", "mats": ["Dark", "Gold", "Metal", "Paint"], "nodes": ["st_conveyor"], "he": "", "note": "belt segment: 1.0 long (along Y) x 0.9 wide, belt top at 0.5", "bytes": 30524}

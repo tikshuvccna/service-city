@@ -1,0 +1,1 @@
+{"tris": 364, "size": [0.8, 0.93, 0.8], "min": [-0.4, 0.0, -0.4], "max": [0.4, 0.93, 0.4], "group": "stations", "mats": ["Cream", "Dark", "Paint"], "nodes": ["st_bin"], "he": "", "note": "round bin 0.8 with lid", "bytes": 14384}

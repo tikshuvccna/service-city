@@ -1,0 +1,1 @@
+{"tris": 384, "size": [1.91, 2.12, 1.65], "min": [-0.96, 0.0, -0.83], "max": [0.96, 2.12, 0.82], "group": "stations", "mats": ["Cream", "Dark", "Glass", "Gold", "Paint", "Wall", "WoodD"], "nodes": ["st_house"], "he": "", "note": "client house 1.6 wide; big front window + door; Paint = roof", "bytes": 25076}

@@ -1,0 +1,1 @@
+{"tris": 494, "size": [1.0, 0.99, 1.0], "min": [-0.5, 0.0, -0.5], "max": [0.5, 0.99, 0.5], "group": "stations", "mats": ["Cream", "Dark", "Gold", "Paint", "Wood", "WoodD"], "nodes": ["st_counter"], "he": "", "note": "service desk 1.0 x 1.0 x 0.9; label on front panel", "bytes": 28416}

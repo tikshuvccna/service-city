@@ -1,0 +1,1 @@
+{"tris": 472, "size": [0.82, 1.19, 0.64], "min": [-0.41, 0.0, -0.31], "max": [0.41, 1.19, 0.33], "group": "stations", "mats": ["Cream", "Dark", "Metal", "Paint"], "nodes": ["st_lever"], "he": "", "note": "lever box 0.8 wide; lever handle leaning back (engine may rotate it visually by swapping)", "bytes": 22104}

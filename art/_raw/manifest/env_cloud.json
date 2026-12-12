@@ -1,0 +1,1 @@
+{"tris": 1504, "size": [3.9, 1.8, 2.15], "min": [-1.9, -0.3, -1.05], "max": [2.0, 1.5, 1.1], "group": "env", "mats": ["Cloud", "CloudS"], "nodes": ["env_cloud"], "he": "", "note": "cloud puff cluster ~3.4 m wide (place below / around islands)", "bytes": 29652}

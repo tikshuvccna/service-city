@@ -1,0 +1,1 @@
+{"tris": 432, "size": [1.4, 0.11, 1.4], "min": [-0.7, 0.0, -0.7], "max": [0.7, 0.11, 0.7], "group": "stations", "mats": ["Cream", "Dark", "Paint"], "nodes": ["st_pad"], "he": "", "note": "round floor button pad 1.4 diameter, 0.1 tall; Paint ring", "bytes": 16532}
