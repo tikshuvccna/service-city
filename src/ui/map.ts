@@ -9,6 +9,7 @@ import { saveData } from '../core/save';
 import { ISLAND_INFO, ISLANDS } from '../islands';
 import { el, esc, bidi } from './dom';
 import { fmtTime } from '../game/shift';
+import { showLobby } from './lobby';
 import { openGarage, openAlbum, openSettings, openCredits } from './panels';
 
 const MEDAL = ['—', '🥉', '🥈', '🥇'];
@@ -87,7 +88,7 @@ export function showMap(start: (n: number, level: number, mode: 'play' | 'lesson
     if (a === 'album') openAlbum();
     if (a === 'settings') openSettings();
     if (a === 'credits') openCredits();
-    if (a === 'crew') { close(); import('./lobby').then((m) => m.showLobby(() => showMap(start))); }
+    if (a === 'crew') { close(); showLobby(() => showMap(start)); }
   });
 
   const drawCard = () => {

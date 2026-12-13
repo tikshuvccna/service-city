@@ -76,7 +76,7 @@ function title() {
       t += dt;
       if (joinPresses().length && ui.isConnected && !document.querySelector('.panel-wrap')) go();
       for (const cl of clouds) { cl.position.x += dt * 0.6; if (cl.position.x > 32) cl.position.x = -32; }
-      figs.forEach((f, i) => { f.rig.parts.Body.position.y = f.rig.rest.Body.y + Math.abs(Math.sin(t * 3 + i)) * 0.08; f.rig.parts.ArmL.rotation.x = Math.sin(t * 3 + i) * 0.5 + 0.6; f.root.rotation.y = Math.sin(t * 0.8 + i) * 0.4; });
+      figs.forEach((f, i) => { f.rig.parts.Body.position.y = f.rig.rest.Body.y + Math.abs(Math.sin(t * 3 + i)) * 0.08; f.rig.parts.ArmL.rotation.x = Math.sin(t * 3 + i) * 0.5 + 0.6; f.root.rotation.y = Math.PI + Math.sin(t * 0.8 + i) * 0.4; });
       const w = app.renderer.domElement.clientWidth, h = app.renderer.domElement.clientHeight;
       camera.aspect = w / h; camera.position.set(0, 0.4, w / h < 1 ? 11 : 6.5); camera.lookAt(0, -0.6, -2); camera.updateProjectionMatrix();
       app.renderer.render(scene, camera);

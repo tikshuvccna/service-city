@@ -5,6 +5,7 @@ import { save, saveData, resetAll } from '../core/save';
 import { getVolume, setVolume, sfx } from '../core/audio';
 import { KEYSETS, keysDown, KEYLABEL } from '../core/input';
 import { ISLANDS, ISLAND_INFO } from '../islands';
+import { PERK_NAME } from '../islands/types';
 import { el, esc, bidi, onFrame } from './dom';
 
 function panel(title: string): { wrap: HTMLElement; body: HTMLElement; close: () => void } {
@@ -14,7 +15,9 @@ function panel(title: string): { wrap: HTMLElement; body: HTMLElement; close: ()
   const body = el('div');
   p.append(body); wrap.append(p);
   document.getElementById('screen')!.append(wrap);
-  const close = () => { wrap.remove(); sfx('click'); };
+  const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape' && wrap.isConnected) { e.stopPropagation(); close(); } };
+  const close = () => { window.removeEventListener('keydown', onKey, true); if (!wrap.isConnected) return; wrap.remove(); sfx('click'); };
+  window.addEventListener('keydown', onKey, true);
   p.querySelector<HTMLButtonElement>('.close')!.onclick = close;
   wrap.addEventListener('click', (e) => { if (e.target === wrap) close(); });
   return { wrap, body, close };
@@ -33,7 +36,7 @@ export function openGarage(onClose: () => void) {
       if (ruler && !own) return `<div class="tile locked"><div class="em">👑</div><b>${esc(h.name)}</b><small>זוכים בזהב אצל השליט</small></div>`;
       return `<div class="tile ${own ? 'own' : ''} ${on ? 'on' : ''}"><div class="em">${ruler ? '👑' : '🎩'}</div><b>${esc(h.name)}</b>${own ? `<button class="btn small ${on ? 'alt' : 'teal'}" data-wear="${id}">${on ? 'להוריד' : 'לחבוש'}</button>` : `<button class="btn small" data-buy="${id}" ${p.coins < h.price ? 'disabled' : ''}><i class="cn"></i> ${h.price}</button>`}</div>`;
     }).join('');
-    body.innerHTML = `<div class="tabs">${tabs}</div><p>מטבעות: <b><i class="cn"></i> ${p.coins}</b> · יתרונות: ${p.perks.length ? p.perks.map((k) => k).join(', ') : 'עדיין אין (מקבלים בכסף אצל השליטים)'}</p><div class="grid">${tiles}</div>
+    body.innerHTML = `<div class="tabs">${tabs}</div><p>מטבעות: <b><i class="cn"></i> ${p.coins}</b> · יתרונות: ${p.perks.length ? p.perks.map((k) => esc(PERK_NAME[k] ?? k)).join(', ') : 'עדיין אין (מקבלים בכסף אצל השליטים)'}</p><div class="grid">${tiles}</div>
     <h3 style="margin-top:16px">צבע הרחפת של הצוות</h3><div class="tabs">${['#ff8a7a', '#4cc3b5', '#ffc94a', '#b9a6ff', '#7fcf8a', '#ff9ad5'].map((c) => `<button data-craft="${c}" class="${saveData().craft === c ? 'on' : ''}" style="background:${c};width:44px;height:34px"></button>`).join('')}</div>`;
     body.querySelectorAll<HTMLButtonElement>('[data-i]').forEach((b) => b.onclick = () => { who = +b.dataset.i!; draw(); });
     body.querySelectorAll<HTMLButtonElement>('[data-buy]').forEach((b) => b.onclick = () => { const id = b.dataset.buy!; const h = HATS[id]; if (p.coins >= h.price) { p.coins -= h.price; p.hats.push(id); p.hat = id; s.hat = id; save(); sfx('coin'); draw(); } });

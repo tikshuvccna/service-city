@@ -41,7 +41,7 @@ const down = new Set<string>();
 const pressedThisFrame = new Set<string>();
 const releasedThisFrame = new Set<string>();
 const BLOCK = new Set(['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space', 'Slash', 'Quote', 'Enter']);
-let typing = () => { const a = document.activeElement; return !!a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA'); };
+let typing = () => { const a = document.activeElement; return !!a && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.tagName === 'SELECT'); };
 
 window.addEventListener('keydown', (e) => {
   if (typing()) return;
